@@ -1,0 +1,48 @@
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+
+# Ignore all environment files
+.env
+.env.*
+
+# Allow the example environment template
+!.env.example
+
+# Production environment secrets
+prod/.env
+
+# ==========================================
+# Backups & Sensitive Data
+# ==========================================
+
+# Ignore local backups
+backups/
+
+# ==========================================
+# Dependencies
+# ==========================================
+
+# Node.js dependencies
+node_modules/
+
+# ==========================================
+# Logs
+# ==========================================
+
+# Ignore log files
+*.log
+
+# ==========================================
+# Operating System Files
+# ==========================================
+
+# macOS metadata
+.DS_Store
+
+# ==========================================
+# Frontend Environment
+# ==========================================
+
+# Local frontend environment variables
+frontend/.env.local
