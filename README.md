@@ -6,6 +6,8 @@ An n8n workflow that receives a website URL through a webhook, fetches and extra
 
 ## Workflow
 
+![Workflow](docs/workflow.png)
+
 1. **Webhook** — `POST /website-audit`, responds through a response node.
 2. **Validate URL** — Code node that validates `url` and `language` and normalizes the URL.
 3. **Valid URL?** — IF node checking `$json.valid`; invalid URLs take the false branch.
